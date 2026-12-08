@@ -10,7 +10,7 @@
     "sass": "^1.23.7"
   },
   "devDependencies": {
-    "cssnano": "^4.1.10"
+    "cssnano": "^10.0.2"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
